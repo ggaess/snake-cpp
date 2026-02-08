@@ -1,0 +1,6 @@
+build/
+*.o
+snake
+.DS_Store
+xcuserdata/
+DerivedData/
